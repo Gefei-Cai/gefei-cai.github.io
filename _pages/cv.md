@@ -34,4 +34,5 @@ Publications
 
 Research Notes
 ======
+* Gefei Cai, Xinyi Li, and Runsheng Liu. Finite separation and bubble connectivity for planar Brownian motion. [PDF](https://gefei-cai.github.io/files/bubble_connectivity.pdf). _AI-assisted manuscript_.
 * Gefei Cai. Supplementary note on monochromatic $n\ge4$ arm exponents for critical planar percolation. [PDF](https://gefei-cai.github.io/files/Supplementary_note_monochromatic.pdf). _AI-assisted manuscript_.
