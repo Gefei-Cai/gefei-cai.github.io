@@ -16,6 +16,7 @@ Research Interests
 
 Publications
 ======
+* Gefei Cai, Shengzhi Jin, Xin Sun, Baojun Wu, and Zijie Zhuang. Integrability of Conformal Loop Ensemble: 4-point correlation function. [PDF](https://gefei-cai.github.io/files/view-3.pdf).
 * Gefei Cai. Monochromatic arm exponents for critical planar percolation. [arXiv:2611.05101](https://arxiv.org/abs/2611.05101).
 * Gefei Cai, Xinyi Li, Daisuke Shiraishi, and Aoteng Xia. The boosted loop-erased random walk. [arXiv:2610.32821](https://arxiv.org/abs/2610.32821).
 * Gefei Cai. A quadratic ancestor inequality for spanning trees. [arXiv:2610.22180](https://arxiv.org/abs/2610.22180).
